@@ -1,0 +1,1 @@
+# Jakie najważniejsze funkcjonalności związane z budżetem ma nam dostarczyć aplikacja?
