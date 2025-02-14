@@ -11,3 +11,9 @@
 ## Czy chcemy aby aplikacja integrowała się z zewnętrznymi systemami? - nie jest to konieczne ale jeśli jest możliwość połączenia tego jakoś z kontem bankowym to jak najbardziej
 
 ## Do jakich osób będzie skierowana aplikacja? - dorosłych, par i małżeństw (ogólnie osoby które muszą pilnie monitorować wydatki)
+
+## Czy zarządzanie budżetem ma dotyczyć jednej waluty?
+
+## Czy budżet ma być jeden na dane konto czy ma być możliwość tworzeniu grup wydatków i przychodów aby dane należały do danego zakresu?
+
+## Na jakiej zasadzie ma polegać dzielenie budżetu z inną osobą?
