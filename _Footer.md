@@ -12,8 +12,8 @@
 
 ## Do jakich osób będzie skierowana aplikacja? - dorosłych, par i małżeństw (ogólnie osoby które muszą pilnie monitorować wydatki)
 
-## Czy zarządzanie budżetem ma dotyczyć jednej waluty?
+## Czy zarządzanie budżetem ma dotyczyć jednej waluty? - na razie tylko w PLN, ale w przyszłości będziemy chcieli wprowadzić jeszcze zarządzanie walutami w EUR i USD
 
-## Czy budżet ma być jeden na dane konto czy ma być możliwość tworzeniu grup wydatków i przychodów aby dane należały do danego zakresu?
+## Czy budżet ma być jeden na dane konto czy ma być możliwość tworzeniu grup wydatków i przychodów aby dane należały do danego zakresu? - Nie do końca rozumiem, ale cel jest taki aby np zarówno jeden użytkownik jak i para miały dostęp do tych samych informacji o wydatkach i mogli wspólnie dodawać wydatki i dochody
 
-## Na jakiej zasadzie ma polegać dzielenie budżetu z inną osobą?
+## Na jakiej zasadzie ma polegać dzielenie budżetu z inną osobą? - tak aby dla danego portfela każdy użytkownik mógł dorzucać i widzieć informacje
