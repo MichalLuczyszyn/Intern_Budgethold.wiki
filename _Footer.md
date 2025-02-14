@@ -2,12 +2,12 @@
 
 ## Jak szybko potrzebujemy gotowej aplikacji? - miesiąc
 
-## Czy chcemy aby aplikacja w przyszłości była rozwijana o nowe funkcjonalności, czy tylko ma być utrzymywana?
+## Czy chcemy aby aplikacja w przyszłości była rozwijana o nowe funkcjonalności, czy tylko ma być utrzymywana? - utrzymanie
 
-## Czy mamy jakieś wymagania odnośnie zastosowanych technologii?
+## Czy mamy jakieś wymagania odnośnie zastosowanych technologii? - nie
 
-## Jak ważne będzie dla nas bezpieczeństwo przechowywanych danych?
+## Jak ważne będzie dla nas bezpieczeństwo przechowywanych danych? - niepotrzebne są jakieś dodatkowe środki, jedynie chce aby nikt poza mną nie zobaczył moich finansów
 
-## Czy chcemy aby aplikacja integrowała się z zewnętrznymi systemami?
+## Czy chcemy aby aplikacja integrowała się z zewnętrznymi systemami? - nie jest to konieczne ale jeśli jest możliwość połączenia tego jakoś z kontem bankowym to jak najbardziej
 
-## Do jakich osób będzie skierowana aplikacja?
+## Do jakich osób będzie skierowana aplikacja? - dorosłych, par i małżeństw (ogólnie osoby które muszą pilnie monitorować wydatki)
