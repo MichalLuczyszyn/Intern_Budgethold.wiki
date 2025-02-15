@@ -18,16 +18,16 @@
 
 ## Na jakiej zasadzie ma polegać dzielenie budżetu z inną osobą? - tak aby dla danego portfela każdy użytkownik mógł dorzucać i widzieć informacje
 
-## Czy ta aplikacja ma być tylko stroną internetową?
+## Czy ta aplikacja ma być tylko stroną internetową? - tak
 
-## Jakie informacje chcemy zapisywać dodając wpis do portfela? Czy dla wydatków i dochodów będą takie same dane?
+## Jakie informacje chcemy zapisywać dodając wpis do portfela? Czy dla wydatków i dochodów będą takie same dane? - Tak, chcemy zapisywać walute, date, kategorie i wartość pieniężną
 
-## Czy raporty mają być tworzone tylko na podstawie wybranego miesiąca, ostatniego czy rozważamy jeszcze jakieś inne warianty obliczania?
+## Czy raporty mają być tworzone tylko na podstawie wybranego miesiąca, ostatniego czy rozważamy jeszcze jakieś inne warianty obliczania? - dowolne, ostani miesiac, od wybranych dat, ostatni rok, jak tylko użytkownikom się podoba
 
-## Czy chcemy aby raporty były w jakiś sposób zapisywane w bazie?
+## Czy chcemy aby raporty były w jakiś sposób zapisywane w bazie? - niekoniecznie
 
-## Co chcemy aby taki raport wydatków zawierał?
+## Co chcemy aby taki raport wydatków zawierał? - ile wpłynęło pieniędzy w danym okresie i ile zostało wydane łącznie i z rozdzieleniem na jakie kategorie
 
-## W jaki sposób chcielibyśmy dodawać kogoś do wspólnego portfela?
+## W jaki sposób chcielibyśmy dodawać kogoś do wspólnego portfela? - to zostawiam tobie, ale dobrze jest od razu zostawić furtkę na dodanie większej ilości użytkowników dodanego portfela w przyszłości
 
-## Czy chcemy robić podział na role w danym portfelu aby zarządzać uprawnieniami?
+## Czy chcemy robić podział na role w danym portfelu aby zarządzać uprawnieniami? - nie, każdy użytkownik który ma do niego dostęp może w nim w pełni zarządzać, ALE chcemy trzymać historię wszystkich wydarzeń na portfelu (czyli jeśli ktoś coś dodał lub usunął chcemy mieć tego wpis)
